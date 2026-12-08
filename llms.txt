@@ -1,0 +1,19 @@
+# java-nightly-devtools-snapshot
+
+> Spring-style Java service that archives nightly developer-tools reports in object storage.
+
+## What this repository proves
+
+User outcome: A concise Java workflow that turns build, release, and diagnostic data into a dated object-storage snapshot.
+Use case: nightly-devtools-backup
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: java
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `storage.object.put`
+
+Infrai capabilities used: storage.bucket.create, storage.object.put
+Runnable entry points: see README.md
+Verification sources: `src/test/java/devtools/SnapshotDecisionTest.java`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
